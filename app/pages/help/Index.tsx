@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 import { Search, BookOpen, ShieldCheck, TrendingUp, Wallet, CircleHelp } from "lucide-react";
 import { getPageMeta } from "@/utils/seo";
 import { renderSEOTags } from "@/utils/seo-tags";
@@ -101,7 +102,7 @@ export default function HelpPage() {
     <main className="bd-help-page">
       <Helmet><title>Help Center | Black DEX</title><meta name="description" content="Learn how to use Black DEX: order types, trading terms, positions, margin, funding, and FAQs." /></Helmet>
       {renderSEOTags(pageMeta, "Help Center")}
-      <div className="bd-help-shell">
+      <div className="bd-help-shell">\n        <div className="bd-help-topbar"><Link to="/" className="bd-help-brand">BLACK DEX</Link><Link to="/" className="bd-help-back">← Back to trading</Link></div>
         <header className="bd-help-hero">
           <div className="bd-help-eyebrow">BLACK DEX SUPPORT</div>
           <h1>Trading, explained.</h1>
