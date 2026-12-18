@@ -1,5 +1,6 @@
 import { FC, useCallback } from "react";
 import { Link } from "react-router-dom";
+import { CircleHelp } from "lucide-react";
 import { modal, useModal } from "@orderly.network/ui";
 import { LeftNavProps, LeftNavItem } from "@orderly.network/ui-scaffold";
 import {
@@ -36,6 +37,7 @@ const TILES: Array<{ href: string; label: string; icon: FC<{ size?: number }> }>
   { href: "/earn", label: "Earn", icon: EarnIcon },
   { href: "/points", label: "Points", icon: PointsIcon },
   { href: "/desk", label: "Desk", icon: DeskIcon },
+  { href: "/help", label: "Help Center", icon: CircleHelp },
 ];
 
 const LeftNavUI: FC<LeftNavUIProps> = (props) => {
