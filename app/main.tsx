@@ -38,6 +38,7 @@ const DeskLayout = lazy(() => import("./pages/desk/Layout"));
 const DeskIndex = lazy(() => import("./pages/desk/Index"));
 const EarnLayout = lazy(() => import("./pages/earn/Layout"));
 const EarnIndex = lazy(() => import("./pages/earn/Index"));
+const HelpIndex = lazy(() => import("./pages/help/Index"));
 
 async function loadRuntimeConfig() {
   return new Promise<void>((resolve) => {
@@ -134,6 +135,7 @@ const router = createBrowserRouter(
           element: <EarnLayout />,
           children: [{ index: true, element: <EarnIndex /> }],
         },
+        { path: "help", element: <HelpIndex /> },
       ],
     },
   ],
