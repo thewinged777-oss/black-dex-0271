@@ -1,5 +1,9 @@
 .bd-help-page{min-height:100vh;background:rgb(var(--oui-color-base-9));color:rgb(var(--oui-color-base-foreground));padding:36px 20px 112px}
 .bd-help-shell{max-width:1120px;margin:0 auto}
+.bd-help-topbar{display:flex;align-items:center;justify-content:space-between;padding:0 2px 20px}
+.bd-help-brand{color:#d4af37;font-size:13px;font-weight:850;letter-spacing:.18em}
+.bd-help-back{color:#aaa;font-size:13px;font-weight:600}
+.bd-help-back:hover{color:#e8d18c}
 .bd-help-hero{padding:42px 44px 34px;border:1px solid rgb(var(--oui-color-line));border-radius:16px;background:radial-gradient(ellipse at 82% 0%,rgba(212,175,55,.12),transparent 42%),linear-gradient(145deg,#111 0%,#050505 70%);text-align:left}
 .bd-help-eyebrow{font-size:11px;font-weight:800;letter-spacing:.22em;color:#d4af37}
 .bd-help-hero h1{font-size:clamp(34px,5vw,54px);line-height:1.04;font-weight:800;letter-spacing:-.04em;margin:14px 0 12px;color:#f5f5f5}
