@@ -44,3 +44,16 @@
 .bd-perp-page input[type="range"] {
   accent-color: rgb(var(--oui-color-primary));
 }
+
+/* Keep Trade content clear of the fixed mobile bottom dock. */
+@media (max-width: 767px) {
+  .bd-perp-page {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .bd-perp-page [class*="overflow-y-auto"],
+  .bd-perp-page [class*="overflow-auto"] {
+    scroll-padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+}
