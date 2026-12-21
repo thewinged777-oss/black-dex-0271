@@ -7,5 +7,6 @@
   "extend.swap": "Обмен",
   "extend.tradingPoints.points": "Баллы",
   "extend.tradingLeaderboard.leaderboard": "Таблица лидеров",
-  "extend.tradingLeaderboard.campaigns": "Кампании"
+  "extend.tradingLeaderboard.campaigns": "Кампании",
+  "transfer.deposit.gasFee.error": "Недостаточно {{token}} для оплаты комиссии за транзакцию. Уменьшите сумму депозита или добавьте {{token}} в кошелёк."
 }
