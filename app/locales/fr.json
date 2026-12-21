@@ -7,5 +7,6 @@
   "extend.swap": "Échanger",
   "extend.tradingPoints.points": "Points",
   "extend.tradingLeaderboard.leaderboard": "Classement",
-  "extend.tradingLeaderboard.campaigns": "Campagnes"
+  "extend.tradingLeaderboard.campaigns": "Campagnes",
+  "transfer.deposit.gasFee.error": "Solde {{token}} insuffisant pour les frais de transaction. Réduisez le montant du dépôt ou ajoutez des {{token}} à votre portefeuille."
 }
