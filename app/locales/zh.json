@@ -7,5 +7,6 @@
   "extend.swap": "兑换",
   "extend.tradingPoints.points": "积分",
   "extend.tradingLeaderboard.leaderboard": "排行榜",
-  "extend.tradingLeaderboard.campaigns": "活动"
+  "extend.tradingLeaderboard.campaigns": "活动",
+  "transfer.deposit.gasFee.error": "{{token}} 不足以支付交易手续费。请减少存款金额或向钱包添加 {{token}}。"
 }
