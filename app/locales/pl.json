@@ -7,5 +7,6 @@
   "extend.swap": "Wymiana",
   "extend.tradingPoints.points": "Punkty",
   "extend.tradingLeaderboard.leaderboard": "Tabela wyników",
-  "extend.tradingLeaderboard.campaigns": "Kampanie"
+  "extend.tradingLeaderboard.campaigns": "Kampanie",
+  "transfer.deposit.gasFee.error": "Za mało {{token}} na opłatę transakcyjną. Zmniejsz kwotę depozytu lub dodaj {{token}} do portfela."
 }
