@@ -7,5 +7,6 @@
   "extend.swap": "Trocar",
   "extend.tradingPoints.points": "Pontos",
   "extend.tradingLeaderboard.leaderboard": "Ranking",
-  "extend.tradingLeaderboard.campaigns": "Campanhas"
+  "extend.tradingLeaderboard.campaigns": "Campanhas",
+  "transfer.deposit.gasFee.error": "Saldo de {{token}} insuficiente para as taxas da transação. Reduza o valor do depósito ou adicione {{token}} à sua carteira."
 }
