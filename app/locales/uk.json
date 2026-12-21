@@ -7,5 +7,6 @@
   "extend.swap": "Обмін",
   "extend.tradingPoints.points": "Очки",
   "extend.tradingLeaderboard.leaderboard": "Таблиця лідерів",
-  "extend.tradingLeaderboard.campaigns": "Кампанії"
+  "extend.tradingLeaderboard.campaigns": "Кампанії",
+  "transfer.deposit.gasFee.error": "Недостатньо {{token}} для оплати комісії за транзакцію. Зменште суму депозиту або додайте {{token}} до гаманця."
 }
