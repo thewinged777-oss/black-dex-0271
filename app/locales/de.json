@@ -7,5 +7,6 @@
   "extend.swap": "Tauschen",
   "extend.tradingPoints.points": "Punkte",
   "extend.tradingLeaderboard.leaderboard": "Bestenliste",
-  "extend.tradingLeaderboard.campaigns": "Kampagnen"
+  "extend.tradingLeaderboard.campaigns": "Kampagnen",
+  "transfer.deposit.gasFee.error": "Nicht genügend {{token}} für die Transaktionsgebühren. Reduziere den Einzahlungsbetrag oder füge deiner Wallet {{token}} hinzu."
 }
