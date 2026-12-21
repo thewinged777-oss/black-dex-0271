@@ -7,5 +7,6 @@
   "extend.swap": "スワップ",
   "extend.tradingPoints.points": "ポイント",
   "extend.tradingLeaderboard.leaderboard": "リーダーボード",
-  "extend.tradingLeaderboard.campaigns": "キャンペーン"
+  "extend.tradingLeaderboard.campaigns": "キャンペーン",
+  "transfer.deposit.gasFee.error": "取引手数料に必要な {{token}} が不足しています。入金額を減らすか、ウォレットに {{token}} を追加してください。"
 }
