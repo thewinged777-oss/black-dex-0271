@@ -7,5 +7,6 @@
   "extend.swap": "Hoán đổi",
   "extend.tradingPoints.points": "Điểm",
   "extend.tradingLeaderboard.leaderboard": "Bảng xếp hạng",
-  "extend.tradingLeaderboard.campaigns": "Chiến dịch"
+  "extend.tradingLeaderboard.campaigns": "Chiến dịch",
+  "transfer.deposit.gasFee.error": "Không đủ {{token}} để trả phí giao dịch. Hãy giảm số tiền nạp hoặc thêm {{token}} vào ví của bạn."
 }
