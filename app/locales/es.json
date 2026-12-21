@@ -7,5 +7,6 @@
   "extend.swap": "Intercambiar",
   "extend.tradingPoints.points": "Puntos",
   "extend.tradingLeaderboard.leaderboard": "Tabla de clasificación",
-  "extend.tradingLeaderboard.campaigns": "Campañas"
+  "extend.tradingLeaderboard.campaigns": "Campañas",
+  "transfer.deposit.gasFee.error": "No tienes suficiente {{token}} para las comisiones de la transacción. Reduce el importe del depósito o añade {{token}} a tu wallet."
 }
