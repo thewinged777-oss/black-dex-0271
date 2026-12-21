@@ -9,5 +9,6 @@
   "extend.swap": "스왑",
   "extend.tradingPoints.points": "포인트",
   "extend.tradingLeaderboard.leaderboard": "리더보드",
-  "extend.tradingLeaderboard.campaigns": "캠페인"
+  "extend.tradingLeaderboard.campaigns": "캠페인",
+  "transfer.deposit.gasFee.error": "거래 수수료를 지불할 {{token}}이 부족합니다. 입금액을 줄이거나 지갑에 {{token}}을 추가하세요."
 }
